@@ -287,21 +287,6 @@ DeviceLab includes basic safety and validation rules:
 - There are no automated tests yet.
 - The UI is currently fixed-size and can be improved with better anchoring/resizing behavior.
 
-## Suggested Next Steps
-
-Good future improvements:
-
-- Add a packet parser.
-- Add unit tests for `ProtocolPackets.pas`.
-- Add TCP server mode.
-- Add UDP packet broadcast.
-- Add export logs to file.
-- Add diagnostic report generation.
-- Add persistent simulation settings.
-- Add README screenshots.
-- Add a cleaner project name/file rename from `project1.*` to `DeviceLab.*`.
-- Add CI or a repeatable build script if the project is moved to GitHub.
-
 ## Portfolio Notes
 
 This project demonstrates:
